@@ -1,6 +1,6 @@
 import { HexGrid } from "@/components/hex-grid/hex-grid";
-import Particles from "./components/Particles";
-export function App() {
+import Particles from "./Particles";
+export function StarField() {
   return (
     <div
       style={{
@@ -37,4 +37,4 @@ export function App() {
   );
 }
 
-export default App;
+export default StarField;
