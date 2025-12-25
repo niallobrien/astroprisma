@@ -1,0 +1,22 @@
+{
+    "sourceFile": "src/components/lib/map-data.ts",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1765645520500,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1765645826937,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n-import { axialDistance, axialRange, Axial } from \"./hex-grid\";\n+import { axialDistance, axialRange } from \"./hex-grid\";\n+import type { Axial } from \"./hex-grid\";\n \n export type RingId = 0 | 1 | 2 | 3 | 4;\n \n export type HexTile = {\n@@ -23,5 +24,5 @@\n       });\n     }\n   }\n   return tiles;\n-}\n\\ No newline at end of file\n+}\n"
+                }
+            ],
+            "date": 1765645520500,
+            "name": "Commit-0",
+            "content": "import { axialDistance, axialRange, Axial } from \"./hex-grid\";\n\nexport type RingId = 0 | 1 | 2 | 3 | 4;\n\nexport type HexTile = {\n  id: string;\n  axial: Axial;\n  ring: RingId;\n};\n\nexport const MAX_RING: RingId = 4;\n\nexport function generateHexTiles(maxRing: RingId = MAX_RING): HexTile[] {\n  const tiles: HexTile[] = [];\n  const coords = axialRange(maxRing);\n  for (const axial of coords) {\n    const distance = axialDistance({ q: 0, r: 0 }, axial);\n    if (distance <= maxRing) {\n      tiles.push({\n        id: `${axial.q},${axial.r}`,\n        axial,\n        ring: distance as RingId,\n      });\n    }\n  }\n  return tiles;\n}"
+        }
+    ]
+}

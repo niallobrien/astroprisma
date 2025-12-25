@@ -1,0 +1,26 @@
+{
+    "sourceFile": "src/components/hex-grid/hex-grid.tsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 2,
+            "patches": [
+                {
+                    "date": 1765644860628,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1765644876469,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,3 @@\n-\"use client\";\n-\n-const HexGridMap = dynamic(\n-  () => import(\"@/components/hex-grid/hex-grid-map\").then((m) => m.HexGridMap),\n-  { ssr: false }\n-);\n-\n export function HexGrid() {\n   return <HexGridMap />;\n }\n"
+                },
+                {
+                    "date": 1765644916854,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,5 @@\n+import { HexGridMap } from \"./hex-grid-map\";\n+\n export function HexGrid() {\n   return <HexGridMap />;\n }\n"
+                }
+            ],
+            "date": 1765644860628,
+            "name": "Commit-0",
+            "content": "\"use client\";\n\nimport dynamic from \"next/dynamic\";\n\nconst HexGridMap = dynamic(\n  () => import(\"@/components/hex-grid/hex-grid-map\").then((m) => m.HexGridMap),\n  { ssr: false }\n);\n\nexport function HexGrid() {\n  return <HexGridMap />;\n}"
+        }
+    ]
+}

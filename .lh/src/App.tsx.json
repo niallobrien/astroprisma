@@ -1,0 +1,34 @@
+{
+    "sourceFile": "src/App.tsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 4,
+            "patches": [
+                {
+                    "date": 1765645056029,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1765645356286,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,7 @@\n-import { ComponentExample } from \"@/components/component-example\";\n import { HexGrid } from \"./components/hex-grid/hex-grid\";\n \n export function App() {\n-return <HexGrid />;\n+  return <HexGrid />;\n }\n \n\\ No newline at end of file\n-export default App;\n+export default App;\n"
+                },
+                {
+                    "date": 1765645390835,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,5 @@\n-import { HexGrid } from \"./components/hex-grid/hex-grid\";\n-\n+import { HexGrid } from '@/components/hex-grid/hex-grid';\n export function App() {\n   return <HexGrid />;\n }\n \n"
+                },
+                {
+                    "date": 1765645408965,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import { HexGrid } from \"@/components/hex-grid/hex-grid\";\n+import { HexGrid } from \"@/components/hex-grid/hex-grid.tsx\";\n export function App() {\n   return <HexGrid />;\n }\n \n"
+                },
+                {
+                    "date": 1765645772203,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-import { HexGrid } from \"@/components/hex-grid/hex-grid\";\n+import { HexGrid } from \"../components/hex-grid/hex-grid\";\n export function App() {\n   return <HexGrid />;\n }\n \n"
+                }
+            ],
+            "date": 1765645056029,
+            "name": "Commit-0",
+            "content": "import { ComponentExample } from \"@/components/component-example\";\nimport { HexGrid } from \"./components/hex-grid/hex-grid\";\n\nexport function App() {\nreturn <HexGrid />;\n}\n\nexport default App;"
+        }
+    ]
+}
