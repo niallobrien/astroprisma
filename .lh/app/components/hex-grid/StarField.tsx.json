@@ -1,0 +1,26 @@
+{
+    "sourceFile": "app/components/hex-grid/StarField.tsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 2,
+            "patches": [
+                {
+                    "date": 1766706065951,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1766706082607,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import { HexGrid } from \"./hex-grid\";\n-import Particles from \"../Particles\";\n+import Particles from \"./Particles\";\n export function StarField() {\n   return (\n     <div\n       style={{\n"
+                },
+                {
+                    "date": 1766706223181,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,5 @@\n+\"use client\"\n import { HexGrid } from \"./hex-grid\";\n import Particles from \"./Particles\";\n export function StarField() {\n   return (\n"
+                }
+            ],
+            "date": 1766706065951,
+            "name": "Commit-0",
+            "content": "import { HexGrid } from \"hex-grid\";\nimport Particles from \"../Particles\";\nexport function StarField() {\n  return (\n    <div\n      style={{\n        width: \"100%\",\n        height: \"100vh\",\n        position: \"relative\",\n        backgroundColor: \"#1d181d\",\n      }}\n    >\n      <Particles\n        particleColors={[\"#ffffff\", \"#ffffff\"]}\n        particleCount={1000}\n        particleSpread={10}\n        speed={0.02}\n        particleBaseSize={100}\n        moveParticlesOnHover={true}\n        alphaParticles\n        disableRotation={false}\n      />\n      <div\n        style={{\n          position: \"absolute\",\n          top: 0,\n          left: 0,\n          right: 0,\n          bottom: 0,\n          zIndex: 1,\n          pointerEvents: \"auto\",\n        }}\n      >\n        <HexGrid />\n      </div>\n    </div>\n  );\n}\n\nexport default StarField;\n"
+        }
+    ]
+}

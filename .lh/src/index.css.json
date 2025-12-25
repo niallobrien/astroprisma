@@ -3,7 +3,7 @@
     "activeCommit": 0,
     "commits": [
         {
-            "activePatchIndex": 3,
+            "activePatchIndex": 4,
             "patches": [
                 {
                     "date": 1765645917034,
@@ -20,6 +20,10 @@
                 {
                     "date": 1765646625141,
                     "content": "Index: \n===================================================================\n--- \n+++ \n@@ -123,40 +123,4 @@\n   body {\n     @apply bg-background text-foreground;\n   }\n }\n-\n-@layer utilities {\n-  .starfield {\n-    position: relative;\n-    background-color: #1d181d;\n-    overflow: hidden;\n-  }\n-\n-  .starfield__svg {\n-    position: absolute;\n-    inset: 0;\n-  }\n-\n-  .star-layer-back {\n-    animation: star-drift-back 34s linear infinite;\n-    opacity: 0.5;\n-  }\n-\n-  .star-layer-mid {\n-    animation: star-drift-mid 26s linear infinite;\n-    opacity: 0.6;\n-  }\n-\n-  .star-layer-front {\n-    animation: star-drift-front 18s linear infinite;\n-    opacity: 0.8;\n-  }\n-\n-  @media (prefers-reduced-motion: reduce) {\n-    .star-layer-back,\n-    .star-layer-mid,\n-    .star-layer-front {\n-      animation: none;\n-    }\n-  }\n-}\n"
+                },
+                {
+                    "date": 1766706020919,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -113,14 +113,5 @@\n   --sidebar-accent: oklch(0.269 0 0);\n   --sidebar-accent-foreground: oklch(0.985 0 0);\n   --sidebar-border: oklch(1 0 0 / 10%);\n   --sidebar-ring: oklch(0.556 0 0);\n-}\n-\n-@layer base {\n-  * {\n-    @apply border-border outline-ring/50;\n-  }\n-  body {\n-    @apply bg-background text-foreground;\n-  }\n-}\n+}\n\\ No newline at end of file\n"
                 }
             ],
             "date": 1765645917033,
