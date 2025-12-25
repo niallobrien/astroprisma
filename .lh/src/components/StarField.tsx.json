@@ -1,0 +1,22 @@
+{
+    "sourceFile": "src/components/StarField.tsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1766691630744,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1766691660074,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -36,5 +36,5 @@\n     </div>\n   );\n }\n \n-export default App;\n+export default StarField;\n"
+                }
+            ],
+            "date": 1766691630744,
+            "name": "Commit-0",
+            "content": "import { HexGrid } from \"@/components/hex-grid/hex-grid\";\nimport Particles from \"./Particles\";\nexport function StarField() {\n  return (\n    <div\n      style={{\n        width: \"100%\",\n        height: \"100vh\",\n        position: \"relative\",\n        backgroundColor: \"#1d181d\",\n      }}\n    >\n      <Particles\n        particleColors={[\"#ffffff\", \"#ffffff\"]}\n        particleCount={1000}\n        particleSpread={10}\n        speed={0.02}\n        particleBaseSize={100}\n        moveParticlesOnHover={true}\n        alphaParticles\n        disableRotation={false}\n      />\n      <div\n        style={{\n          position: \"absolute\",\n          top: 0,\n          left: 0,\n          right: 0,\n          bottom: 0,\n          zIndex: 1,\n          pointerEvents: \"auto\",\n        }}\n      >\n        <HexGrid />\n      </div>\n    </div>\n  );\n}\n\nexport default App;\n"
+        }
+    ]
+}
