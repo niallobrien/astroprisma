@@ -1,6 +1,6 @@
 "use client";
 
-import { HexGrid } from "./hex-grid";
+import { HexGrid } from "./HexGrid";
 import Particles from "./Particles";
 export function StarField() {
   return (

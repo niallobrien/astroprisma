@@ -6,8 +6,8 @@ import {
   hexPolygonPoints,
   ringRadiusInPixels,
   HEX_RADIUS,
-} from "../lib/hex-grid";
-import { generateHexTiles } from "../lib/map-data";
+} from "./hex-grid";
+import { generateHexTiles } from "./map-data";
 
 const VIEWBOX = { width: 700, height: 500 };
 const CENTER = { x: VIEWBOX.width / 2, y: VIEWBOX.height / 2 };
